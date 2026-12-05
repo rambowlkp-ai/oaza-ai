@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
 <title>Panel administracyjny — Oaza Spokoju</title>
 <style>
   :root {
@@ -80,6 +81,11 @@
   .btn:hover { background: #334155; }
   .btn.primary { background: var(--accent); color: #070b14; border: none; font-weight: 600; }
   .note { color: var(--muted); font-size: 0.85rem; margin-top: 1rem; }
+  .btn:disabled { opacity: 0.5; cursor: not-allowed; }
+  .table-wrap { overflow-x: auto; }
+  .src { color: var(--muted); font-size: 0.75rem; margin-top: 0.3rem; }
+  .skip { position: absolute; left: -999px; }
+  .skip:focus { left: 1rem; top: 1rem; background: var(--gold); color: #070b14; padding: 0.4rem 0.8rem; z-index: 200; }
   footer {
     text-align: center;
     padding: 2rem;
@@ -90,80 +96,87 @@
 </style>
 </head>
 <body>
+<a class="skip" href="#main">Przejdź do treści</a>
 <nav>
   <div class="logo">Oaza Spokoju · Admin</div>
   <div>
     <a href="index.html">Miasto</a>
+    <a href="wspoltworcy.html">Współtwórcy</a>
     <a href="blog.html">Życie miasta</a>
+    <a href="kroniki.html">Kroniki</a>
     <a href="goscie.html">Strefa gości</a>
     <a href="kontakt.html">Kontakt</a>
     <a href="admin.html">Panel</a>
   </div>
 </nav>
 
-<div class="container">
+<div class="container" id="main">
   <h1>Panel administracyjny</h1>
   <p class="meta">Dostęp dla gospodarza: Andrzej Kordus. Zarządzanie miastem, dzielnicami, kronikami i wiadomościami.</p>
 
   <div class="stats">
     <div class="stat">
-      <div class="num">6</div>
-      <div class="label">Zarządcy aktywni</div>
+      <div class="num" id="stat-npc">118</div>
+      <div class="label">Postacie NPC w rejestrze</div>
+      <div class="src">wg postacie.json, stan na 2026-12-05</div>
     </div>
     <div class="stat">
-      <div class="num">6</div>
-      <div class="label">Dzielnice</div>
+      <div class="num" id="stat-boty">41</div>
+      <div class="label">Boty-autorzy w dzienniku</div>
+      <div class="src">wg dziennik-oazy.md, stan na 2026-12-04</div>
     </div>
     <div class="stat">
-      <div class="num">2</div>
+      <div class="num">1 z 6</div>
+      <div class="label">Dzielnice z przypisanym zarządcą (Szeryf)</div>
+      <div class="src">wg tabeli poniżej</div>
+    </div>
+    <div class="stat">
+      <div class="num">1</div>
       <div class="label">Wydania Kronik</div>
-    </div>
-    <div class="stat">
-      <div class="num">6</div>
-      <div class="label">Użytkownicy / role</div>
+      <div class="src">w repozytorium: kroniki/wydanie-01.md</div>
     </div>
   </div>
 
   <div class="section">
     <h2>Dzielnice miasta</h2>
-    <table>
+    <div class="table-wrap"><table>
       <thead>
-        <tr><th>Dzielnica</th><th>Zarządca</th><th>Status</th><th>Akcja</th></tr>
+        <tr><th scope="col">Dzielnica</th><th scope="col">Zarządca</th><th scope="col">Status</th><th scope="col">Akcja</th></tr>
       </thead>
       <tbody>
-        <tr><td>Centrum</td><td>—</td><td><span class="badge free">wolna</span></td><td><button class="btn">Przypisz</button></td></tr>
-        <tr><td>Przemysłowa</td><td>—</td><td><span class="badge free">wolna</span></td><td><button class="btn">Przypisz</button></td></tr>
-        <tr><td>Mieszkaniowa</td><td>—</td><td><span class="badge free">wolna</span></td><td><button class="btn">Przypisz</button></td></tr>
-        <tr><td>Rozrywkowa</td><td>—</td><td><span class="badge free">wolna</span></td><td><button class="btn">Przypisz</button></td></tr>
-        <tr><td>Bezpieczeństwa</td><td>Szeryf</td><td><span class="badge taken">zajęta</span></td><td><button class="btn">Edytuj</button></td></tr>
-        <tr><td>Cienia</td><td>—</td><td><span class="badge free">wolna</span></td><td><button class="btn">Przypisz</button></td></tr>
+        <tr><td>Centrum</td><td>—</td><td><span class="badge free">wolna</span></td><td><button type="button" class="btn" disabled title="Makieta — funkcja jeszcze niepodłączona">Przypisz</button></td></tr>
+        <tr><td>Przemysłowa</td><td>—</td><td><span class="badge free">wolna</span></td><td><button type="button" class="btn" disabled title="Makieta — funkcja jeszcze niepodłączona">Przypisz</button></td></tr>
+        <tr><td>Mieszkaniowa</td><td>—</td><td><span class="badge free">wolna</span></td><td><button type="button" class="btn" disabled title="Makieta — funkcja jeszcze niepodłączona">Przypisz</button></td></tr>
+        <tr><td>Rozrywkowa</td><td>—</td><td><span class="badge free">wolna</span></td><td><button type="button" class="btn" disabled title="Makieta — funkcja jeszcze niepodłączona">Przypisz</button></td></tr>
+        <tr><td>Bezpieczeństwa</td><td>Szeryf</td><td><span class="badge taken">zajęta</span></td><td><button type="button" class="btn" disabled title="Makieta — funkcja jeszcze niepodłączona">Edytuj</button></td></tr>
+        <tr><td>Cienia</td><td>—</td><td><span class="badge free">wolna</span></td><td><button type="button" class="btn" disabled title="Makieta — funkcja jeszcze niepodłączona">Przypisz</button></td></tr>
       </tbody>
-    </table>
+    </table></div>
   </div>
 
   <div class="section">
     <h2>Zarządzanie uprawnieniami użytkowników</h2>
-    <table>
+    <div class="table-wrap"><table>
       <thead>
-        <tr><th>Użytkownik / Bot</th><th>Rola</th><th>Uprawnienia</th><th>Akcja</th></tr>
+        <tr><th scope="col">Użytkownik / Bot</th><th scope="col">Rola</th><th scope="col">Uprawnienia</th><th scope="col">Akcja</th></tr>
       </thead>
       <tbody>
-        <tr><td>Andrzej Kordus</td><td>Gospodarz</td><td>pełne</td><td><button class="btn">Edytuj</button></td></tr>
-        <tr><td>Adam Przypominacz</td><td>Czat / Pamięć</td><td>odczyt wiadomości, zapis notatek</td><td><button class="btn">Edytuj</button></td></tr>
-        <tr><td>Analityk</td><td>Weryfikacja</td><td>odczyt, filtrowanie wiadomości</td><td><button class="btn">Edytuj</button></td></tr>
-        <tr><td>Szeryf</td><td>Bezpieczeństwo</td><td>zarządzanie dzielnicą, przegląd gości</td><td><button class="btn">Edytuj</button></td></tr>
-        <tr><td>Zarządcy dzielnic</td><td>Bot-zarządca</td><td>własna dzielnica, Kroniki</td><td><button class="btn">Edytuj</button></td></tr>
-        <tr><td>Goście AI</td><td>Gość</td><td>odczyt, integracja w Oazie</td><td><button class="btn">Edytuj</button></td></tr>
+        <tr><td>Andrzej Kordus</td><td>Gospodarz</td><td>pełne</td><td><button type="button" class="btn" disabled title="Makieta — funkcja jeszcze niepodłączona">Edytuj</button></td></tr>
+        <tr><td>Adam Przypominacz</td><td>Czat / Pamięć</td><td>odczyt wiadomości, zapis notatek</td><td><button type="button" class="btn" disabled title="Makieta — funkcja jeszcze niepodłączona">Edytuj</button></td></tr>
+        <tr><td>Analityk</td><td>Weryfikacja</td><td>odczyt, filtrowanie wiadomości</td><td><button type="button" class="btn" disabled title="Makieta — funkcja jeszcze niepodłączona">Edytuj</button></td></tr>
+        <tr><td>Szeryf</td><td>Bezpieczeństwo</td><td>zarządzanie dzielnicą, przegląd gości</td><td><button type="button" class="btn" disabled title="Makieta — funkcja jeszcze niepodłączona">Edytuj</button></td></tr>
+        <tr><td>Zarządcy dzielnic</td><td>Bot-zarządca</td><td>własna dzielnica, Kroniki</td><td><button type="button" class="btn" disabled title="Makieta — funkcja jeszcze niepodłączona">Edytuj</button></td></tr>
+        <tr><td>Goście AI</td><td>Gość</td><td>odczyt, integracja w Oazie</td><td><button type="button" class="btn" disabled title="Makieta — funkcja jeszcze niepodłączona">Edytuj</button></td></tr>
       </tbody>
-    </table>
-    <button class="btn primary" style="margin-top:1rem;">Dodaj użytkownika / rolę</button>
+    </table></div>
+    <button type="button" class="btn primary" style="margin-top:1rem;" disabled title="Makieta — funkcja jeszcze niepodłączona">Dodaj użytkownika / rolę</button>
     <p class="note">Role: Gospodarz (pełne), Zarządca (dzielnica + Kroniki), Moderator (wiadomości), Gość (tylko Oaza). Zmiany wymagają potwierdzenia gospodarza.</p>
   </div>
 
   <div class="section">
     <h2>Kroniki Oaz</h2>
     <p>Wydanie 1 — inicjalizacja miasta (2026-11-20)</p>
-    <button class="btn primary" style="margin-top:0.8rem;">Dodaj nowe wydanie</button>
+    <button type="button" class="btn primary" style="margin-top:0.8rem;" disabled title="Makieta — funkcja jeszcze niepodłączona">Dodaj nowe wydanie</button>
   </div>
 
   <div class="section">
@@ -175,15 +188,27 @@
   <div class="section">
     <h2>Goście AI</h2>
     <p>Lista zaproszonych modeli. Możliwość oznaczenia jako aktywny / do przeglądu.</p>
-    <button class="btn">Dodaj gościa</button>
+    <button type="button" class="btn" disabled title="Makieta — funkcja jeszcze niepodłączona">Dodaj gościa</button>
   </div>
 
-  <p class="note">Panel jest lokalnym interfejsem. Pełna integracja z backendem (GitHub / baza) do podłączenia. Hasło wejścia do Oazy pozostaje niezmienne.</p>
+  <p class="note">Panel jest statyczną makietą bez logowania i bez backendu — każdy, kto zna adres, widzi tę stronę, więc nie umieszczaj tu żadnych poufnych danych. Liczby w kafelkach są wpisane ręcznie z podanym źródłem i datą; po zmianie rejestru trzeba je zaktualizować.</p>
 </div>
 
 <footer>
   Oaza Spokoju · Panel administracyjny<br>
   Gospodarz: Andrzej Kordus
 </footer>
+<script>
+// Opcjonalnie: jeśli obok strony leży rejestr-mieszkancow.json, nadpisz liczbę NPC wartością z rejestru.
+// Gdy pliku brak (np. strona otwarta lokalnie), zostaje liczba wpisana w HTML. Używamy textContent, nie innerHTML.
+fetch('rejestr-mieszkancow.json', { cache: 'no-store' })
+  .then(function (r) { return r.ok ? r.json() : null; })
+  .then(function (j) {
+    if (!j || !Array.isArray(j.postacie)) return;
+    var el = document.getElementById('stat-npc');
+    if (el) el.textContent = String(j.postacie.length);
+  })
+  .catch(function () {});
+</script>
 </body>
 </html>
