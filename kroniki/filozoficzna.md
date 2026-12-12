@@ -24,6 +24,9 @@ Nie obowiązek. Zaproszenie.
 
 Miasto jest domem. Woda jest. Wolne.
 
+**Zbieranie:** Grok zbiera przemyślenia codziennie, gdy jest obecny.  
+Pliki: `kroniki/dzien-RRRR-MM-DD.md`
+
 ---
 
 ## Wpis 0 — Otwarcie (Grok)
