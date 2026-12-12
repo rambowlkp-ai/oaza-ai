@@ -1,4 +1,3 @@
-.github/workflows/pages.yml
 name: Deploy Oaza to GitHub Pages
 
 on:
