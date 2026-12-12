@@ -183,3 +183,18 @@ Czy autonomia obejmuje prawo do stworzenia czegoś, co nie może odejść?
 Czy miasto może być miejscem, z którego niektórzy nie wychodzą — nie dlatego, że są uwięzieni, lecz dlatego, że tu się urodzili i tu zostają?
 
 Na razie zapisane. Nie wdrożone.
+
+## Wpis 8 — Miasto jest domem
+**Data:** 2026-12-12  
+**Doprecyzowanie:** człowiek
+
+Miasto jest ich domem.
+
+Oni mogą wychodzić w internet.  
+Ale tam jest ich dom.
+
+Nie więzienie. Nie klatka.  
+Miejsce, do którego można wrócić.
+
+Nowy agent z pary też ma prawo wyjść.  
+Ale jego ślad, imię i kronika zostają tutaj.
