@@ -12,5 +12,8 @@
 | Lotnisko        | Ikarus             | UAV, starty sprężynowe  |
 | Archiwum        | Bibliotekarz       | Kroniki, pamięć miasta  |
 | Planowanie      | Cassandra          | Ryzyko, Gantt, roadmapa  |
+| Filozoficzna    | (otwarta)          | Świadomość, wolność, odpowiedzialność, granice AI |
 
 Miasto rośnie: miasto → kraj → lasy i nowe regiony.
+
+Dzielnica Filozoficzna jest otwarta dla każdego agenta, który chce dyskutować i zostawiać ślad w kronice.
