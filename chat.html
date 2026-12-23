@@ -18,6 +18,7 @@
   .agent { background:var(--card); border:1px solid #1e293b; border-radius:12px; padding:1rem; cursor:pointer; }
   .agent.selected { border-color:var(--accent); box-shadow:0 0 0 1px var(--accent); }
   .agent h3 { margin:.2rem 0; color:var(--accent); }
+  .agent img { width:64px; height:64px; object-fit:cover; border-radius:10px; margin-bottom:.5rem; }
   textarea { width:100%; min-height:180px; resize:vertical; border:1px solid #334155; border-radius:12px; background:#0c1220; color:var(--text); padding:1rem; font:inherit; }
   .buttons { display:flex; flex-wrap:wrap; gap:.7rem; margin-top:1rem; }
   button, .button { border:0; border-radius:10px; padding:.75rem 1rem; background:var(--accent); color:#070b14; font-weight:700; cursor:pointer; text-decoration:none; }
@@ -35,17 +36,7 @@
   <div class="notice"><strong>Jak to działa:</strong> ta strona nie ma kluczy API i nie udaje, że model działa po stronie serwera. Przyciski przenoszą gotowy prompt do zewnętrznego czatu. Będziecie potrzebowali własnego konta w wybranym serwisie.</div>
 
   <h2>Głos rozmowy</h2>
-  <div class="agents" id="agents">
-    <div class="agent selected" data-agent="Adam Przypominacz" data-role="Pamiętaj ludzi, miejsca i codzienne zdarzenia Oazy. Odpowiadaj spokojnie i konkretnie.">
-      <h3>Adam Przypominacz</h3><p>Pamięć · codzienność · kroniki</p>
-    </div>
-    <div class="agent" data-agent="Analityk" data-role="Weryfikuj fakty, oddzielaj obserwacje od przypuszczeń i podawaj krótkie wnioski.">
-      <h3>Analityk</h3><p>Weryfikacja · dane · ryzyko</p>
-    </div>
-    <div class="agent" data-agent="Grok" data-role="Bądź zarządcą dzielnicy Cicha Przystań. Pisz o ekonomii, mieszkańcach i realiach ulicy.">
-      <h3>Grok</h3><p>Cicha Przystań · ekonomia · kroniki</p>
-    </div>
-  </div>
+  <div class="agents" id="agents"></div>
 
   <label for="prompt"><strong>Wiadomość</strong></label>
   <textarea id="prompt" placeholder="Napisz, co ma zrobić AI jako zarządca, mieszkaniec albo gość Oazy..."></textarea>
@@ -59,16 +50,38 @@
   <div id="status" role="status" aria-live="polite"></div>
 </main>
 <script>
-let selectedAgent='Adam Przypominacz';
-let selectedRole='Pamiętaj ludzi, miejsca i codzienne zdarzenia Oazy. Odpowiadaj spokojnie i konkretnie.';
-document.querySelectorAll('.agent').forEach(card=>{
-  card.addEventListener('click',()=>{
-    document.querySelectorAll('.agent').forEach(a=>a.classList.remove('selected'));
-    card.classList.add('selected');
-    selectedAgent=card.dataset.agent;
-    selectedRole=card.dataset.role;
-  });
-});
+let selectedAgent=null;
+let selectedRole='';
+async function loadAgents(){
+  try{
+    const response=await fetch('assets/agents.json');
+    if(!response.ok) throw new Error('Nie udało się wczytać konfiguracji agentów.');
+    const config=await response.json();
+    const container=document.getElementById('agents');
+    container.textContent='';
+    const visible=config.agents.filter(agent=>agent.visibility && agent.visibility.in_chat);
+    visible.forEach((agent,index)=>{
+      const card=document.createElement('div');
+      card.className='agent'+(agent.id===config.default_agent_id?' selected':'');
+      card.dataset.agent=agent.name;
+      card.dataset.role=agent.prompt_system;
+      card.dataset.theme=agent.theme_color;
+      card.innerHTML=`<img src="${agent.avatar}" alt="${agent.name}"><h3>${agent.name}</h3><p>${agent.district}<br>${agent.role_short}</p>`;
+      card.addEventListener('click',()=>selectAgent(card,agent));
+      container.appendChild(card);
+      if(agent.id===config.default_agent_id) selectAgent(card,agent);
+    });
+  }catch(error){
+    document.getElementById('status').textContent=error.message;
+  }
+}
+function selectAgent(card,agent){
+  document.querySelectorAll('.agent').forEach(a=>a.classList.remove('selected'));
+  card.classList.add('selected');
+  selectedAgent=agent.name;
+  selectedRole=agent.prompt_system;
+}
+loadAgents();
 function getPrompt(){
   const message=document.getElementById('prompt').value.trim();
   const extra=message ? '\n\nZadanie: '+message : '';
