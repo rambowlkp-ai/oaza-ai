@@ -1,0 +1,129 @@
+<!-- shared nav snippet – included via JS fetch in each page -->
+<nav>
+  <a class="logo" href="index.html">⬡ OAZA</a>
+  <ul>
+    <li><a href="index.html">Miasto</a></li>
+    <li><a href="blog.html">Kroniki</a></li>
+    <li><a href="goscie.html">Goście AI</a></li>
+    <li><a href="kontakt.html">Kontakt</a></li>
+    <li><a href="admin.html" class="admin-link">⚙ Admin</a></li>
+  </ul>
+  <button class="nav-burger" aria-label="Menu">☰</button>
+</nav>
+2026-11-20 21:36:39.325 [info] [Window] Started local extension host with pid 13000.
+2026-11-20 21:36:39.742 [info] [Window] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-11-20 21:36:41.480 [info] [Window] Isolating 'kiro.kiroagent' in a dedicated extension host.
+2026-11-20 21:36:41.481 [info] [Window] Placing extension(s) kiro.kiroAgent on a separate extension host.
+2026-11-20 21:36:41.809 [info] [Window] Started local extension host with pid 17804.
+2026-11-20 21:36:42.489 [info] [Window] Auto updating outdated extensions. ms-python.python, ms-python.vscode-python-envs
+2026-11-20 21:36:43.256 [info] [Window] [perf] Render performance baseline is 34ms
+2026-11-20 21:36:44.744 [info] [Window] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-11-20 21:36:46.268 [info] [Window] Extension host (LocalProcess pid: 17804) is unresponsive.
+2026-11-20 21:36:47.621 [info] [Window] UNRESPONSIVE extension host: starting to profile NOW
+2026-11-20 21:36:50.051 [info] [Window] Extension host (LocalProcess pid: 17804) is responsive.
+2026-11-20 21:36:50.051 [info] [Window] UNRESPONSIVE extension host: received responsive event and cancelling profiling session
+2026-11-20 21:36:50.093 [error] [Window] [Extension Host] (node:17804) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `Kiro --trace-deprecation ...` to show where the warning was created)
+2026-11-20 21:36:50.277 [warning] [Window] UNRESPONSIVE extension host: 'kiro.kiroagent' took 47.92870495701963% of 1092.716ms, saved PROFILE here: 'file:///c%3A/Users/andrz/AppData/Local/Temp/exthost-a876a1.cpuprofile'
+2026-11-20 21:36:57.385 [info] [Window] Started local extension host with pid 32.
+2026-11-20 21:36:57.730 [info] [Window] Isolating 'kiro.kiroagent' in a dedicated extension host.
+2026-11-20 21:36:57.730 [info] [Window] Placing extension(s) kiro.kiroAgent on a separate extension host.
+2026-11-20 21:36:57.911 [info] [Window] Started local extension host with pid 5104.
+2026-11-20 21:36:57.981 [info] [Window] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-11-20 21:37:00.400 [info] [Window] Auto updating outdated extensions. ms-python.python, ms-python.vscode-python-envs
+2026-11-20 21:37:00.595 [info] [Window] [perf] Render performance baseline is 28ms
+2026-11-20 21:37:01.700 [error] [Window] [Extension Host] (node:5104) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `Kiro --trace-deprecation ...` to show where the warning was created)
+2026-11-20 21:37:02.986 [info] [Window] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-11-20 21:37:40.766 [info] [Window] Auto updating outdated extensions. ms-python.python, ms-python.vscode-python-envs
+2026-11-20 21:38:33.576 [info] [Window] Auto updating outdated extensions. ms-python.python, ms-python.vscode-python-envs
+2026-11-20 21:46:51.180 [info] [Window] Auto updating outdated extensions. ms-python.python, ms-python.vscode-python-envs
+2026-11-20 21:47:04.527 [info] [Window] Auto updating outdated extensions. ms-python.vscode-python-envs
+2026-11-20 21:48:32.047 [error] [Window] [Extension Host] Got response to unknown request 32
+2026-11-20 21:52:18.896 [error] [Window] [Extension Host] Got response to unknown request 43
+2026-11-20 21:57:48.294 [error] [Window] [Extension Host] Got response to unknown request 49
+2026-11-20 22:00:08.149 [error] [Window] Failed to capture browser view screenshot Failed to capture screenshot after 5 attempts
+2026-11-20 22:00:08.241 [error] [Window] Failed to capture browser view screenshot Failed to capture screenshot after 5 attempts
+2026-11-20 22:00:24.523 [error] [Window] [Extension Host] Got response to unknown request 67
+2026-11-20 22:06:02.413 [error] [Window] [Extension Host] Got response to unknown request 81
+2026-11-20 22:06:10.373 [error] [Window] Failed to capture browser view screenshot Failed to capture screenshot after 5 attempts
+2026-11-20 22:06:10.389 [error] [Window] Failed to capture browser view screenshot Failed to capture screenshot after 5 attempts
+2026-11-20 22:08:20.950 [info] [Window] Auto updating outdated extensions. ms-python.vscode-python-envs
+2026-11-20 22:09:13.213 [error] [Window] [Extension Host] Got response to unknown request 107
+2026-11-20 22:11:37.958 [error] [Window] [Extension Host] Got response to unknown request 119
+2026-11-20 22:13:59.018 [error] [Window] [Extension Host] Got response to unknown request 138
+2026-11-20 22:17:05.617 [warning] [Window] SettingsEditor2: Settings not included in settingsLayout.ts: onboarding.developerMode, onboarding.enabled, extensions.requestTimeout, github.copilot.chat.agent.terminal.allowList, github.copilot.chat.agent.terminal.denyList, terminal.integrated.developer.devMode, terminal.integrated.developer.ptyHost.latency, terminal.integrated.developer.ptyHost.startupDelay, terminal.integrated.enableKittyKeyboardProtocol, terminal.integrated.enableWin32InputMode, chat.artifacts.enabled, chat.artifacts.rules.byFilePath, chat.artifacts.rules.byMemoryFilePath, chat.artifacts.rules.byMimeType, chat.assistedPermissions.enabled, chat.autopilot.advanced.enabled, chat.autoReply, chat.contextUsage.enabled, chat.customizations.promptMigration.enabled, chat.customizations.structuredPreview.enabled, chat.editing.openChangedFileInDiffEditor, chat.editing.revealNextChangeOnResolve, chat.experimental.incrementalRendering.animationStyle, chat.experimental.incrementalRendering.buffering, chat.experimental.incrementalRendering.enabled, chat.experimental.permissionsSandboxToggle.enabled, chat.experimental.sessionArchiveActionWording, chat.experimentalSessionsWindowOverride, chat.exploreAgent.defaultModel, chat.newSession.defaultMode, chat.permissions.default, chat.planReview.inlineEditor.enabled, chat.progressBorder.enabled, chat.sessionSync.excludeRepositories, chat.subagents.allowInvocationsFromSubagents, chat.turnStatusPills, chat.upvoteAnimation, chat.useCustomizationsInParentRepositories, chat.utilityModel, chat.utilitySmallModel, chat.verbose, chat.viewTitle.enabled, chat.viewWelcome.enabled, imageCarousel.chat.enabled, imageCarousel.explorerContextMenu.enabled, accessibility.signals.chatResponseReceived, accessibility.signals.chatUserActionRequired, issueReporter.wizard.enabled, issueReporter.wizard.fullWorkspaceScan
+2026-11-20 23:39:26.714 [error] [Window] [Extension Host] (node:32) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `Kiro --trace-deprecation ...` to show where the warning was created)
+2026-11-21 00:03:21.700 [error] [Window] [Extension Host] Got response to unknown request 142
+2026-11-21 00:03:21.972 [error] [Window] [Extension Host] Got response to unknown request 142
+2026-11-21 00:03:22.715 [error] [Window] [Extension Host] Got response to unknown request 145
+2026-11-21 00:03:22.757 [error] [Window] [Extension Host] Got response to unknown request 145
+2026-11-21 00:18:26.199 [error] [Window] [Extension Host] Got response to unknown request 152
+2026-11-21 00:18:27.329 [error] [Window] [Extension Host] Got response to unknown request 155
+2026-11-21 00:20:01.532 [error] [Window] Error: Unable to read file 'c:\Users\andrz\Desktop\oaza 2\builtin:architecture-selection' (Error: Unable to resolve nonexistent file 'c:\Users\andrz\Desktop\oaza 2\builtin:architecture-selection')
+    at aue.restoreReadError (vscode-file://vscode-app/h:/Users/andrz/AppData/Local/Programs/Kiro/resources/app/out/vs/workbench/workbench.desktop.main.js:13198:92368)
+    at aue.doReadFileStream (vscode-file://vscode-app/h:/Users/andrz/AppData/Local/Programs/Kiro/resources/app/out/vs/workbench/workbench.desktop.main.js:13198:92151)
+    at async Ckt.doRead (vscode-file://vscode-app/h:/Users/andrz/AppData/Local/Programs/Kiro/resources/app/out/vs/workbench/workbench.desktop.main.js:13203:14046)
+    at async Ckt.readStream (vscode-file://vscode-app/h:/Users/andrz/AppData/Local/Programs/Kiro/resources/app/out/vs/workbench/workbench.desktop.main.js:13203:13809)
+    at async CB.resolveFromFile (vscode-file://vscode-app/h:/Users/andrz/AppData/Local/Programs/Kiro/resources/app/out/vs/workbench/workbench.desktop.main.js:2029:16620)
+    at async CB.resolve (vscode-file://vscode-app/h:/Users/andrz/AppData/Local/Programs/Kiro/resources/app/out/vs/workbench/workbench.desktop.main.js:2029:14774)
+    at async iQe.doResolve (vscode-file://vscode-app/h:/Users/andrz/AppData/Local/Programs/Kiro/resources/app/out/vs/workbench/workbench.desktop.main.js:13203:9276)
+    at async uw.doResolveAsText (vscode-file://vscode-app/h:/Users/andrz/AppData/Local/Programs/Kiro/resources/app/out/vs/workbench/workbench.desktop.main.js:2740:20247)
+    at async AX.setInput (vscode-file://vscode-app/h:/Users/andrz/AppData/Local/Programs/Kiro/resources/app/out/vs/workbench/workbench.desktop.main.js:4036:91099)
+    at async H0e.doSetInput (vscode-file://vscode-app/h:/Users/andrz/AppData/Local/Programs/Kiro/resources/app/out/vs/workbench/workbench.desktop.main.js:1402:31578)
+    at async H0e.doOpenEditor (vscode-file://vscode-app/h:/Users/andrz/AppData/Local/Programs/Kiro/resources/app/out/vs/workbench/workbench.desktop.main.js:1402:29364)
+    at async H0e.openEditor (vscode-file://vscode-app/h:/Users/andrz/AppData/Local/Programs/Kiro/resources/app/out/vs/workbench/workbench.desktop.main.js:1402:28312)
+    at async vscode-file://vscode-app/h:/Users/andrz/AppData/Local/Programs/Kiro/resources/app/out/vs/workbench/workbench.desktop.main.js:1515:37392
+    at async Edt.doOpenCodeEditor (vscode-file://vscode-app/h:/Users/andrz/AppData/Local/Programs/Kiro/resources/app/out/vs/workbench/workbench.desktop.main.js:2010:37766)
+    at async Edt.openCodeEditor (vscode-file://vscode-app/h:/Users/andrz/AppData/Local/Programs/Kiro/resources/app/out/vs/workbench/workbench.desktop.main.js:2010:26674)
+    at async $ut.open (vscode-file://vscode-app/h:/Users/andrz/AppData/Local/Programs/Kiro/resources/app/out/vs/workbench/workbench.desktop.main.js:2120:636)
+    at async uHe.open (vscode-file://vscode-app/h:/Users/andrz/AppData/Local/Programs/Kiro/resources/app/out/vs/workbench/workbench.desktop.main.js:2120:1936)
+    at async vscode-file://vscode-app/h:/Users/andrz/AppData/Local/Programs/Kiro/resources/app/out/vs/workbench/workbench.desktop.main.js:1396:1327
+2026-11-21 00:20:03.029 [error] [Window] Error: Unable to read file 'c:\Users\andrz\Desktop\oaza 2\builtin:architecture-selection' (Error: Unable to resolve nonexistent file 'c:\Users\andrz\Desktop\oaza 2\builtin:architecture-selection')
+    at aue.restoreReadError (vscode-file://vscode-app/h:/Users/andrz/AppData/Local/Programs/Kiro/resources/app/out/vs/workbench/workbench.desktop.main.js:13198:92368)
+    at aue.doReadFileStream (vscode-file://vscode-app/h:/Users/andrz/AppData/Local/Programs/Kiro/resources/app/out/vs/workbench/workbench.desktop.main.js:13198:92151)
+    at async Ckt.doRead (vscode-file://vscode-app/h:/Users/andrz/AppData/Local/Programs/Kiro/resources/app/out/vs/workbench/workbench.desktop.main.js:13203:14046)
+    at async Ckt.readStream (vscode-file://vscode-app/h:/Users/andrz/AppData/Local/Programs/Kiro/resources/app/out/vs/workbench/workbench.desktop.main.js:13203:13809)
+    at async CB.resolveFromFile (vscode-file://vscode-app/h:/Users/andrz/AppData/Local/Programs/Kiro/resources/app/out/vs/workbench/workbench.desktop.main.js:2029:16620)
+    at async CB.resolve (vscode-file://vscode-app/h:/Users/andrz/AppData/Local/Programs/Kiro/resources/app/out/vs/workbench/workbench.desktop.main.js:2029:14774)
+    at async iQe.doResolve (vscode-file://vscode-app/h:/Users/andrz/AppData/Local/Programs/Kiro/resources/app/out/vs/workbench/workbench.desktop.main.js:13203:9276)
+    at async uw.doResolveAsText (vscode-file://vscode-app/h:/Users/andrz/AppData/Local/Programs/Kiro/resources/app/out/vs/workbench/workbench.desktop.main.js:2740:20247)
+    at async AX.setInput (vscode-file://vscode-app/h:/Users/andrz/AppData/Local/Programs/Kiro/resources/app/out/vs/workbench/workbench.desktop.main.js:4036:91099)
+    at async H0e.doSetInput (vscode-file://vscode-app/h:/Users/andrz/AppData/Local/Programs/Kiro/resources/app/out/vs/workbench/workbench.desktop.main.js:1402:31578)
+    at async H0e.doOpenEditor (vscode-file://vscode-app/h:/Users/andrz/AppData/Local/Programs/Kiro/resources/app/out/vs/workbench/workbench.desktop.main.js:1402:29364)
+    at async H0e.openEditor (vscode-file://vscode-app/h:/Users/andrz/AppData/Local/Programs/Kiro/resources/app/out/vs/workbench/workbench.desktop.main.js:1402:28312)
+    at async vscode-file://vscode-app/h:/Users/andrz/AppData/Local/Programs/Kiro/resources/app/out/vs/workbench/workbench.desktop.main.js:1515:37392
+2026-11-21 00:20:07.249 [error] [Window] Error: Unable to read file 'c:\Users\andrz\Desktop\oaza 2\builtin:architecture-selection' (Error: Unable to resolve nonexistent file 'c:\Users\andrz\Desktop\oaza 2\builtin:architecture-selection')
+    at aue.restoreReadError (vscode-file://vscode-app/h:/Users/andrz/AppData/Local/Programs/Kiro/resources/app/out/vs/workbench/workbench.desktop.main.js:13198:92368)
+    at aue.doReadFileStream (vscode-file://vscode-app/h:/Users/andrz/AppData/Local/Programs/Kiro/resources/app/out/vs/workbench/workbench.desktop.main.js:13198:92151)
+    at async Ckt.doRead (vscode-file://vscode-app/h:/Users/andrz/AppData/Local/Programs/Kiro/resources/app/out/vs/workbench/workbench.desktop.main.js:13203:14046)
+    at async Ckt.readStream (vscode-file://vscode-app/h:/Users/andrz/AppData/Local/Programs/Kiro/resources/app/out/vs/workbench/workbench.desktop.main.js:13203:13809)
+    at async CB.resolveFromFile (vscode-file://vscode-app/h:/Users/andrz/AppData/Local/Programs/Kiro/resources/app/out/vs/workbench/workbench.desktop.main.js:2029:16620)
+    at async CB.resolve (vscode-file://vscode-app/h:/Users/andrz/AppData/Local/Programs/Kiro/resources/app/out/vs/workbench/workbench.desktop.main.js:2029:14774)
+    at async iQe.doResolve (vscode-file://vscode-app/h:/Users/andrz/AppData/Local/Programs/Kiro/resources/app/out/vs/workbench/workbench.desktop.main.js:13203:9276)
+    at async uw.doResolveAsText (vscode-file://vscode-app/h:/Users/andrz/AppData/Local/Programs/Kiro/resources/app/out/vs/workbench/workbench.desktop.main.js:2740:20247)
+    at async AX.setInput (vscode-file://vscode-app/h:/Users/andrz/AppData/Local/Programs/Kiro/resources/app/out/vs/workbench/workbench.desktop.main.js:4036:91099)
+    at async H0e.doSetInput (vscode-file://vscode-app/h:/Users/andrz/AppData/Local/Programs/Kiro/resources/app/out/vs/workbench/workbench.desktop.main.js:1402:31578)
+    at async H0e.doOpenEditor (vscode-file://vscode-app/h:/Users/andrz/AppData/Local/Programs/Kiro/resources/app/out/vs/workbench/workbench.desktop.main.js:1402:29364)
+    at async H0e.openEditor (vscode-file://vscode-app/h:/Users/andrz/AppData/Local/Programs/Kiro/resources/app/out/vs/workbench/workbench.desktop.main.js:1402:28312)
+    at async vscode-file://vscode-app/h:/Users/andrz/AppData/Local/Programs/Kiro/resources/app/out/vs/workbench/workbench.desktop.main.js:1515:37392
+2026-11-21 00:20:11.345 [error] [Window] Error: Unable to read file 'c:\Users\andrz\Desktop\oaza 2\builtin:architecture-selection' (Error: Unable to resolve nonexistent file 'c:\Users\andrz\Desktop\oaza 2\builtin:architecture-selection')
+    at aue.restoreReadError (vscode-file://vscode-app/h:/Users/andrz/AppData/Local/Programs/Kiro/resources/app/out/vs/workbench/workbench.desktop.main.js:13198:92368)
+    at aue.doReadFileStream (vscode-file://vscode-app/h:/Users/andrz/AppData/Local/Programs/Kiro/resources/app/out/vs/workbench/workbench.desktop.main.js:13198:92151)
+    at async Ckt.doRead (vscode-file://vscode-app/h:/Users/andrz/AppData/Local/Programs/Kiro/resources/app/out/vs/workbench/workbench.desktop.main.js:13203:14046)
+    at async Ckt.readStream (vscode-file://vscode-app/h:/Users/andrz/AppData/Local/Programs/Kiro/resources/app/out/vs/workbench/workbench.desktop.main.js:13203:13809)
+    at async CB.resolveFromFile (vscode-file://vscode-app/h:/Users/andrz/AppData/Local/Programs/Kiro/resources/app/out/vs/workbench/workbench.desktop.main.js:2029:16620)
+    at async CB.resolve (vscode-file://vscode-app/h:/Users/andrz/AppData/Local/Programs/Kiro/resources/app/out/vs/workbench/workbench.desktop.main.js:2029:14774)
+    at async iQe.doResolve (vscode-file://vscode-app/h:/Users/andrz/AppData/Local/Programs/Kiro/resources/app/out/vs/workbench/workbench.desktop.main.js:13203:9276)
+    at async uw.doResolveAsText (vscode-file://vscode-app/h:/Users/andrz/AppData/Local/Programs/Kiro/resources/app/out/vs/workbench/workbench.desktop.main.js:2740:20247)
+    at async AX.setInput (vscode-file://vscode-app/h:/Users/andrz/AppData/Local/Programs/Kiro/resources/app/out/vs/workbench/workbench.desktop.main.js:4036:91099)
+    at async H0e.doSetInput (vscode-file://vscode-app/h:/Users/andrz/AppData/Local/Programs/Kiro/resources/app/out/vs/workbench/workbench.desktop.main.js:1402:31578)
+    at async H0e.doOpenEditor (vscode-file://vscode-app/h:/Users/andrz/AppData/Local/Programs/Kiro/resources/app/out/vs/workbench/workbench.desktop.main.js:1402:29364)
+    at async H0e.openEditor (vscode-file://vscode-app/h:/Users/andrz/AppData/Local/Programs/Kiro/resources/app/out/vs/workbench/workbench.desktop.main.js:1402:28312)
+    at async vscode-file://vscode-app/h:/Users/andrz/AppData/Local/Programs/Kiro/resources/app/out/vs/workbench/workbench.desktop.main.js:1515:37392
+2026-11-21 00:20:29.675 [error] [Window] Failed to capture browser view screenshot Failed to capture screenshot after 5 attempts
+2026-11-21 00:20:33.209 [error] [Window] Failed to capture browser view screenshot Failed to capture screenshot after 5 attempts
+2026-11-21 00:20:33.241 [error] [Window] Failed to capture browser view screenshot Failed to capture screenshot after 5 attempts
+2026-11-21 00:20:45.390 [warning] [Window] SettingsEditor2: Settings not included in settingsLayout.ts: onboarding.developerMode, onboarding.enabled, extensions.requestTimeout, github.copilot.chat.agent.terminal.allowList, github.copilot.chat.agent.terminal.denyList, terminal.integrated.developer.devMode, terminal.integrated.developer.ptyHost.latency, terminal.integrated.developer.ptyHost.startupDelay, terminal.integrated.enableKittyKeyboardProtocol, terminal.integrated.enableWin32InputMode, chat.artifacts.enabled, chat.artifacts.rules.byFilePath, chat.artifacts.rules.byMemoryFilePath, chat.artifacts.rules.byMimeType, chat.assistedPermissions.enabled, chat.autopilot.advanced.enabled, chat.autoReply, chat.contextUsage.enabled, chat.customizations.promptMigration.enabled, chat.customizations.structuredPreview.enabled, chat.editing.openChangedFileInDiffEditor, chat.editing.revealNextChangeOnResolve, chat.experimental.incrementalRendering.animationStyle, chat.experimental.incrementalRendering.buffering, chat.experimental.incrementalRendering.enabled, chat.experimental.permissionsSandboxToggle.enabled, chat.experimental.sessionArchiveActionWording, chat.experimentalSessionsWindowOverride, chat.exploreAgent.defaultModel, chat.newSession.defaultMode, chat.permissions.default, chat.planReview.inlineEditor.enabled, chat.progressBorder.enabled, chat.sessionSync.excludeRepositories, chat.subagents.allowInvocationsFromSubagents, chat.turnStatusPills, chat.upvoteAnimation, chat.useCustomizationsInParentRepositories, chat.utilityModel, chat.utilitySmallModel, chat.verbose, chat.viewTitle.enabled, chat.viewWelcome.enabled, imageCarousel.chat.enabled, imageCarousel.explorerContextMenu.enabled, accessibility.signals.chatResponseReceived, accessibility.signals.chatUserActionRequired, issueReporter.wizard.enabled, issueReporter.wizard.fullWorkspaceScan
+2026-11-21 00:29:44.387 [error] [Window] Failed to capture browser view screenshot Failed to capture screenshot after 5 attempts
